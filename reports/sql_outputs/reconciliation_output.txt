@@ -1,0 +1,12 @@
+PASS  orders (SQL 96,478 / Py 96,478)
+PASS  customers 
+PASS  revenue (R$ 15,419,773.75)
+PASS  monthly orders 
+PASS  monthly revenue 
+PASS  avg delivery days 
+PASS  on-time % (93.23%)
+PASS  avg review 
+PASS  RFM scores & segment for every customer (93,358 of 93,358 identical)
+PASS  cohort matrix (all cells) 
+
+10 of 10 checks passed

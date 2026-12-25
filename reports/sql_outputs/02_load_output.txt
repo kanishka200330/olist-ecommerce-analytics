@@ -1,0 +1,12 @@
++------------------------------+-----------+
+| table_name                   | row_count |
++------------------------------+-----------+
+| customers                    |     99441 |
+| sellers                      |      3095 |
+| product_category_translation |        73 |
+| products                     |     32951 |
+| orders                       |     99441 |
+| order_items                  |    112650 |
+| order_payments               |    103886 |
+| order_reviews                |    100000 |
++------------------------------+-----------+

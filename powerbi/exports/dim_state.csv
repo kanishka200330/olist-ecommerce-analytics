@@ -1,0 +1,28 @@
+﻿state_code,state_name,region,country
+AC,Acre,North,Brazil
+AP,Amapá,North,Brazil
+AM,Amazonas,North,Brazil
+PA,Pará,North,Brazil
+RO,Rondônia,North,Brazil
+RR,Roraima,North,Brazil
+TO,Tocantins,North,Brazil
+AL,Alagoas,Northeast,Brazil
+BA,Bahia,Northeast,Brazil
+CE,Ceará,Northeast,Brazil
+MA,Maranhão,Northeast,Brazil
+PB,Paraíba,Northeast,Brazil
+PE,Pernambuco,Northeast,Brazil
+PI,Piauí,Northeast,Brazil
+RN,Rio Grande do Norte,Northeast,Brazil
+SE,Sergipe,Northeast,Brazil
+DF,Distrito Federal,Center-West,Brazil
+GO,Goiás,Center-West,Brazil
+MT,Mato Grosso,Center-West,Brazil
+MS,Mato Grosso do Sul,Center-West,Brazil
+ES,Espírito Santo,Southeast,Brazil
+MG,Minas Gerais,Southeast,Brazil
+RJ,Rio de Janeiro,Southeast,Brazil
+SP,São Paulo,Southeast,Brazil
+PR,Paraná,South,Brazil
+RS,Rio Grande do Sul,South,Brazil
+SC,Santa Catarina,South,Brazil

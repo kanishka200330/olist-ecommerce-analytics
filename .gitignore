@@ -1,0 +1,21 @@
+# Raw and intermediate data (download / regenerate - see data/README.md)
+data/raw/*.csv
+data/processed/*.csv
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Power BI temporary files
+*.pbix.bak
+~$*

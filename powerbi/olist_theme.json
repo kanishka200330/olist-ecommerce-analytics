@@ -1,0 +1,37 @@
+{
+  "name": "Olist Analytics",
+  "dataColors": ["#2563EB", "#F97316", "#6B7280", "#93C5FD", "#FDBA74", "#1E3A8A", "#9CA3AF", "#BFDBFE"],
+  "background": "#FFFFFF",
+  "foreground": "#111827",
+  "tableAccent": "#2563EB",
+  "good": "#2563EB",
+  "neutral": "#6B7280",
+  "bad": "#F97316",
+  "maximum": "#1E3A8A",
+  "center": "#93C5FD",
+  "minimum": "#EFF6FF",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#111827" },
+    "header": { "fontFace": "Segoe UI Semibold", "fontSize": 11, "color": "#111827" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#374151" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#2563EB" }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "border": [{ "show": false }],
+        "background": [{ "show": true, "color": { "solid": { "color": "#FFFFFF" } }, "transparency": 0 }]
+      }
+    },
+    "card": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#F3F4F6" } }, "transparency": 0 }]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#F9FAFB" } }, "transparency": 0 }]
+      }
+    }
+  }
+}
